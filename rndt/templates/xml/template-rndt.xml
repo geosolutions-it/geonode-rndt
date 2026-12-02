@@ -431,7 +431,7 @@
          <gmd:spatialRepresentationType>
             <gmd:MD_SpatialRepresentationTypeCode 
                codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/Codelist/ML_gmxCodelists.xml#MD_SpatialRepresentationTypeCode"
-               codeListValue="{{layer.spatial_representation_type.identifier}}">{{layer.spatial_representation_type.identifier}}</gmd:MD_SpatialRepresentationTypeCode>
+               codeListValue="{{metadata.spatial_representation_type.id}}">{{metadata.spatial_representation_type.label}}</gmd:MD_SpatialRepresentationTypeCode>
          </gmd:spatialRepresentationType>
 
          <gmd:spatialResolution>
