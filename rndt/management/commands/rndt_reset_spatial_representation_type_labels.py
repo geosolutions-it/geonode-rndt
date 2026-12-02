@@ -2,6 +2,7 @@ from django.core.management.base import BaseCommand
 from geonode.base.management.command_utils import setup_logger
 from geonode.base.models import SpatialRepresentationType
 
+
 logger = setup_logger()
 
 # identifier -> official Italian label (RNDT spec)
